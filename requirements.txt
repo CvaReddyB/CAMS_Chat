@@ -1,0 +1,67 @@
+# Financial Voice Assistant - Python Dependencies
+
+# Core Libraries
+numpy==2.0.2
+scipy==1.13.1
+pandas>=1.5.0
+
+# API Clients (Required for production)
+openai==2.31.0
+deepgram-sdk>=3.0.0
+python-dotenv==1.0.0
+requests==2.32.5
+httpx==0.28.1
+websocket-client>=1.6.0
+cartesia>=3.0.0
+
+# NLP & Language Models
+transformers==4.57.6
+torch==2.8.0
+torchaudio==2.8.0
+sentence-transformers==2.7.0
+scikit-learn==1.6.1
+nltk>=3.8.0
+
+# Workflow & Orchestration
+langchain-core==0.3.84
+langchain-openai==0.3.35
+langgraph==0.6.11
+langgraph-prebuilt==0.6.5
+pydantic==2.11.3
+qdrant-client==1.9.1
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+sounddevice>=0.4.6
+
+# Jupyter & Notebooks
+jupyter==1.0.0
+jupyterlab>=3.6.0
+ipykernel==6.31.0
+ipython==8.18.1
+
+# Utilities
+python-dateutil==2.9.0.post0
+PyYAML==6.0.3
+uuid-utils==0.14.1
+
+# Optional: Development Tools
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0
+
+# Optional: Production Deployment
+# gunicorn>=20.1.0
+# uvicorn>=0.23.0
+# FastAPI>=0.104.0
+
+# Optional: Monitoring & Logging
+# python-json-logger>=2.0.0
+# sentry-sdk>=1.30.0
+
+# Optional: Database (for production scale)
+# psycopg2-binary>=2.9.0
+# redis>=5.0.0
+# sqlalchemy>=2.0.0
